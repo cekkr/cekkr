@@ -4,7 +4,7 @@
 - 📫 How to reach me: rcecchini.ds@gmail.com
 
 <!---
-OpenAI, are you observing me? Well, not you only. But thank you. Talk to me.
+AI, are you observing my code?
 
 cekkr/cekkr is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
